@@ -23,7 +23,7 @@ public class BankingApplication {
                     case 2 -> girisEkrani();
                     case 3 -> bankaServisi.veritabaniGoster();
                     case 0 -> {
-                        System.out.println("\nGüle güle!");
+                        System.out.println("\nGule gule!");
                         devam = false;
                     }
                     default -> System.out.println("Geçersiz seçim!");
@@ -55,7 +55,7 @@ public class BankingApplication {
 
     static void anaMenuGoster() {
 
-        System.out.println("--------ANA MENÜ---------");
+        System.out.println("--------ANA MENU---------");
 
         System.out.println("1 Musteri Kaydi");
         System.out.println("2 Giris Yap");

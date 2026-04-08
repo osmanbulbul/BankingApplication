@@ -17,8 +17,8 @@ public class BankaServisi {
         Musteri yeniMusteri = new Musteri(musteriId, ad, soyad, tcKimlikNo, sifre);
         String sonuc = musteriRepository.musteriEkle(yeniMusteri);
         if (sonuc != null) {
-            System.out.println("\nKayıt başarılı!");
-            System.out.println("Müşteri ID : " + musteriId);
+            System.out.println("\nKayit basarili");
+            System.out.println("Musteri ID : " + musteriId);
             System.out.println("Ad Soyad   : " + ad + " " + soyad);
             System.out.println("TC Kimlik  : " + tcKimlikNo);
             return yeniMusteri;
@@ -29,10 +29,10 @@ public class BankaServisi {
     public Musteri girisYap(String tcKimlikNo, String sifre) {
         if (musteriRepository.girisKontrol(tcKimlikNo, sifre)) {
             Musteri musteri = musteriRepository.tcIleGetir(tcKimlikNo);
-            System.out.println("\nGiriş başarılı! Hoş geldiniz, " + musteri.getAd() + " " + musteri.getSoyad());
+            System.out.println("\nGiris basarili Hos geldiniz, " + musteri.getAd() + " " + musteri.getSoyad());
             return musteri;
         }
-        System.out.println("\nHata: TC Kimlik No veya şifre hatali.");
+        System.out.println("\nHata: TC Kimlik No veya sifre hatali.");
         return null;
     }
 
