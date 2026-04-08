@@ -81,7 +81,7 @@ public class MusteriRepository {
         System.out.println("Toplam Kayit: " + musteriler.size() + " musteri");
     }
 
-    public List<MNusteri> getTumMusteriler(){
+    public List<Musteri> getTumMusteriler(){
         return musteriler;
     }
 
